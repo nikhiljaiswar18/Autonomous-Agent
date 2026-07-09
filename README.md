@@ -368,9 +368,10 @@ User downloads the proposal
 
 **Nikhil Jaiswar**
 
-Final Year Computer Science Engineering Student
+Aspiring AIML and Gen AI Engineer
 
 Interested in:
+- Artificial Intelligence and Machine Learning
 - Python Development
 - FastAPI
 - Autonomous AI Agents
